@@ -1,5 +1,7 @@
 # ClipKit
 
+[![CI](https://github.com/ZEMPYX/clipkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ZEMPYX/clipkit/actions/workflows/ci.yml)
+
 A command-line tool that turns horizontal stream clips into vertical shorts for TikTok, YouTube Shorts and Instagram Reels. Give it a VOD and a start and end time, and it cuts the moment, reframes it to 1080×1920, puts a headline above the video, and adds your @handle as a watermark.
 
 ![Before and after: a 16:9 source, the blur layout, and the crop layout](docs/before-after.jpg)
